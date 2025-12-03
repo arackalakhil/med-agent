@@ -1,0 +1,10 @@
+streamlit
+google-generativeai
+google-adk
+pandas
+python-dotenv
+opencv-python
+pytesseract
+fitz
+PyMuPDF
+Pillow

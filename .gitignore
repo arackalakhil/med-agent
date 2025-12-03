@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+venv/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Uploaded files
+user_uploads/
+data/
+
+# Keys and config
+
+*.key
+*.json
+
+# CSV & TXT output
+data/*.csv
+data/*.txt
+.env
